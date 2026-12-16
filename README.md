@@ -68,6 +68,8 @@ git clone https://github.com/furinalover8236/obsidian-uts.git "Universal Trainee
  * In the side menu, select Appearance.
  * Next to Themes, select 'Universal Trainee Saki' from the dropdown list.
 
+[Click here for view Universal Trainee Saki Hyprland rice showcase post on r/unixporn subreddit](https://www.reddit.com/r/unixporn/comments/1jm1i9r/hyprland_my_first_rice/)
+
 ## Star History
 
 <a href="https://www.star-history.com/#furinalover8236/UTS-Hyprland&Date">
